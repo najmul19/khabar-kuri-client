@@ -42,9 +42,9 @@ const CheckOutForm = () => {
       })
       .catch((error) => {
         //console.log.error(
-          "Error creating payment intent:",
-          error.response?.data || error.message
-        );
+        //   "Error creating payment intent:",
+        //   error.response?.data || error.message
+        // );
       });
   }, [axiosSecure, totalPrice]);
 
