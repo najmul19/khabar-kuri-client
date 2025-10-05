@@ -1,0 +1,29 @@
+/* testimonials.css */
+.glass-header-wrapper {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.testimonials-swiper {
+  padding-bottom: 3rem;
+}
+
+.testimonials-swiper .swiper-button-next,
+.testimonials-swiper .swiper-button-prev {
+  color: #0C6C84;
+  background: rgba(255, 255, 255, 0.8);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.testimonials-swiper .swiper-button-next::after,
+.testimonials-swiper .swiper-button-prev::after {
+  font-size: 1.2rem;
+}
+
+[data-theme="dark"] .testimonials-swiper .swiper-button-next,
+[data-theme="dark"] .testimonials-swiper .swiper-button-prev {
+  background: rgba(31, 41, 55, 0.8);
+  color: #85C0C6;
+}
